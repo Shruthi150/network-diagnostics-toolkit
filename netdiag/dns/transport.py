@@ -9,6 +9,13 @@ import time
 from netdiag.dns.constants import DNS_PORT
 from netdiag.dns.wire import DNSMessage, DNSWireError, decode_message
 
+__all__ = [
+    "DNSTransportError",
+    "query_tcp",
+    "query_udp",
+    "send_dns_query",
+]
+
 
 class DNSTransportError(OSError):
     """Raised when a DNS server cannot be reached or returns an invalid reply."""

@@ -7,7 +7,6 @@ name = "netdiag"
 version = "0.1.0"
 description = "Network Diagnostics Toolkit: raw-socket ICMP ping & traceroute and recursive DNS wire-format resolver"
 readme = "README.md"
-license = { file = "LICENSE" }
 requires-python = ">=3.10"
 authors = [
     { name = "Shruthi Bathini" },
@@ -18,7 +17,6 @@ classifiers = [
     "Environment :: Console",
     "Intended Audience :: Developers",
     "Intended Audience :: System Administrators",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",

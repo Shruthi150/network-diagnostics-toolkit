@@ -141,9 +141,3 @@ All unit tests run offline using deterministic socket/transport mocks (no root p
 ```bash
 python -m unittest discover -s tests -v
 ```
-
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.

@@ -19,6 +19,14 @@ from netdiag.icmp.packet import (
 )
 from netdiag.icmp.ping import _create_icmp_socket, _wait_readable
 
+__all__ = [
+    "HopResult",
+    "ProbeResult",
+    "TracerouteClient",
+    "TracerouteResult",
+    "summarize_hop",
+]
+
 _UNREACHABLE_ANNOTATIONS: dict[int, str] = {
     ICMPCode.NET_UNREACHABLE: "!N",
     ICMPCode.HOST_UNREACHABLE: "!H",

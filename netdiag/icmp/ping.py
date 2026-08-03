@@ -20,6 +20,14 @@ from netdiag.icmp.packet import (
     parse_ipv4_header,
 )
 
+__all__ = [
+    "PingClient",
+    "PingReply",
+    "PingStatistics",
+    "RawSocketPermissionError",
+    "compute_ping_statistics",
+]
+
 
 class RawSocketPermissionError(PermissionError):
     """Raised when the process lacks privileges to open an ICMP raw socket."""
